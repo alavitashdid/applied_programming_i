@@ -1,0 +1,10 @@
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+data/raw
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
