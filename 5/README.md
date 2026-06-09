@@ -53,3 +53,26 @@ API の基本的な仕組みを理解し，Python からデータを取得して
   - 日付列と天気カテゴリを作成する
 - 前処理後データ：data/processed/jma_tokyo_weather_pop_clean.csv
 - 注意：気温データは地点名で提供されるため，天気表とは別表として扱う
+
+## 第8回 可視化記録
+
+- 元データ：data/raw/jma_tokyo_forecast.json
+- 出典：気象庁ホームページ
+- URL：https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json
+- 観察用ノートブック：notebooks/visualization.ipynb（Gitでは管理しない）
+- 週間予報の前処理・集計スクリプト：src/build_weekly_forecast_tables.py
+- 可視化スクリプト：
+  - src/plot_weekly_pop.py
+  - src/plot_weekly_temperature.py
+  - src/write_visualization_comment.py
+- 週間予報データ・集計データ：
+  - data/processed/jma_tokyo_weekly_weather.csv
+  - data/processed/jma_tokyo_weekly_temperature.csv
+  - data/processed/jma_tokyo_weekly_weather_summary.csv
+  - data/processed/jma_tokyo_weekly_temperature_summary.csv
+- 出力した図：
+  - reports/figures/weekly_pop_by_area.png
+  - reports/figures/weekly_temperature_tokyo.png
+- 可視化の目的：
+  - 地域別に週間の降水確率の変化を確認する
+  - 東京の最低気温と最高気温の変化を確認する
